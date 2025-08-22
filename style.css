@@ -1,0 +1,56 @@
+h1 {
+  text-align: center;
+}
+*{
+    
+
+}
+.boxmodel {
+  width: 700px;
+  height: 350px;
+  gap: 80px;
+  margin-left: 25px;
+  margin-right: 25px;
+  display: flex;
+  justify-content: space-between;
+}
+img {
+  width: 250px;
+}
+#one {
+  background-color: green;
+  
+  
+}
+#two {
+  background-color: yellow;
+}
+#three {
+  background-color: blue;
+}
+#four {
+  background-color: black;
+}
+#box{
+      width: 700px;
+  height: 350px;
+  gap: 80px;
+  margin-left: 25px;
+  margin-right: 25px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.first{
+    background-color: aqua;
+    
+}
+.second{
+    background-color: black;
+}
+.third{
+    background-color: brown;
+}
+.fourth{
+    background-color: blueviolet;
+}
